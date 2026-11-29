@@ -15,11 +15,11 @@ public:
             if (free.empty()) continue;
             int pref = i % k;
             auto it = free.lower_bound(pref);
-            if (it == free.end()) it = free.begin();
+            if (it == free.end()) it = free.begin() ;
             int s = *it;
             free.erase(it);
             ++cnt[s];
-            busy.emplace(t + load[i], s);
+            busy.emplace(t + load[i], s) ;
         }
         int mx = *max_element(cnt.begin(), cnt.end());
         vector<int> ans;
