@@ -7,21 +7,22 @@ public:
         int right = n-1 ;
         int sum = 0 ;
         vector <int> ans ;
-        
         while ( left < right ) {
-
-            if ( numbers[left] + numbers[right] == target ) {
-                ans.push_back(left+1);
-                ans.push_back(right+1);
-                return ans ;
+            sum = numbers[left] + numbers[right] ;
+            if ( sum > target ) {
+                right--;
             }
-            else if ( numbers[left] + numbers[right] > target ) {
-                right-- ;
+            else if ( sum < target ) {
+                left++ ;
             }
             else {
-                left++ ;
+                ans.push_back(left+1) ;
+                ans.push_back(right+1) ;
+                break  ;
             }
         }
         return ans ;
+        
+      
     }
 };
