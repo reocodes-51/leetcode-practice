@@ -68,6 +68,7 @@ Each problem is organized in its own directory and typically includes:
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/reocodes-51/leetcode-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/reocodes-51/leetcode-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/reocodes-51/leetcode-practice/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/reocodes-51/leetcode-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/reocodes-51/leetcode-practice/tree/master/0455-assign-cookies) |
 | [0486-predict-the-winner](https://github.com/reocodes-51/leetcode-practice/tree/master/0486-predict-the-winner) |
 | [0540-single-element-in-a-sorted-array](https://github.com/reocodes-51/leetcode-practice/tree/master/0540-single-element-in-a-sorted-array) |
@@ -159,6 +160,7 @@ Each problem is organized in its own directory and typically includes:
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/reocodes-51/leetcode-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/reocodes-51/leetcode-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/reocodes-51/leetcode-practice/tree/master/0278-first-bad-version) |
+| [0349-intersection-of-two-arrays](https://github.com/reocodes-51/leetcode-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/reocodes-51/leetcode-practice/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/reocodes-51/leetcode-practice/tree/master/0374-guess-number-higher-or-lower) |
 | [0540-single-element-in-a-sorted-array](https://github.com/reocodes-51/leetcode-practice/tree/master/0540-single-element-in-a-sorted-array) |
@@ -240,6 +242,7 @@ Each problem is organized in its own directory and typically includes:
 | [0049-group-anagrams](https://github.com/reocodes-51/leetcode-practice/tree/master/0049-group-anagrams) |
 | [0202-happy-number](https://github.com/reocodes-51/leetcode-practice/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/reocodes-51/leetcode-practice/tree/master/0205-isomorphic-strings) |
+| [0349-intersection-of-two-arrays](https://github.com/reocodes-51/leetcode-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0424-longest-repeating-character-replacement](https://github.com/reocodes-51/leetcode-practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/reocodes-51/leetcode-practice/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/reocodes-51/leetcode-practice/tree/master/0560-subarray-sum-equals-k) |
@@ -378,6 +381,7 @@ Each problem is organized in its own directory and typically includes:
 | [0202-happy-number](https://github.com/reocodes-51/leetcode-practice/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/reocodes-51/leetcode-practice/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/reocodes-51/leetcode-practice/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/reocodes-51/leetcode-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/reocodes-51/leetcode-practice/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/reocodes-51/leetcode-practice/tree/master/0567-permutation-in-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/reocodes-51/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
@@ -522,6 +526,7 @@ Each problem is organized in its own directory and typically includes:
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/reocodes-51/leetcode-practice/tree/master/0049-group-anagrams) |
+| [0349-intersection-of-two-arrays](https://github.com/reocodes-51/leetcode-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/reocodes-51/leetcode-practice/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/reocodes-51/leetcode-practice/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/reocodes-51/leetcode-practice/tree/master/0628-maximum-product-of-three-numbers) |
