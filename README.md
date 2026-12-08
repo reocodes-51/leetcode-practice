@@ -86,6 +86,7 @@ Each problem is organized in its own directory and typically includes:
 | [1046-last-stone-weight](https://github.com/reocodes-51/leetcode-practice/tree/master/1046-last-stone-weight) |
 | [1051-height-checker](https://github.com/reocodes-51/leetcode-practice/tree/master/1051-height-checker) |
 | [1052-grumpy-bookstore-owner](https://github.com/reocodes-51/leetcode-practice/tree/master/1052-grumpy-bookstore-owner) |
+| [1122-relative-sort-array](https://github.com/reocodes-51/leetcode-practice/tree/master/1122-relative-sort-array) |
 | [1140-stone-game-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/1140-stone-game-ii) |
 | [1260-shift-2d-grid](https://github.com/reocodes-51/leetcode-practice/tree/master/1260-shift-2d-grid) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/reocodes-51/leetcode-practice/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -251,6 +252,7 @@ Each problem is organized in its own directory and typically includes:
 | [0771-jewels-and-stones](https://github.com/reocodes-51/leetcode-practice/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/reocodes-51/leetcode-practice/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/reocodes-51/leetcode-practice/tree/master/0930-binary-subarrays-with-sum) |
+| [1122-relative-sort-array](https://github.com/reocodes-51/leetcode-practice/tree/master/1122-relative-sort-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/reocodes-51/leetcode-practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/reocodes-51/leetcode-practice/tree/master/1386-cinema-seat-allocation) |
 | [1512-number-of-good-pairs](https://github.com/reocodes-51/leetcode-practice/tree/master/1512-number-of-good-pairs) |
@@ -533,6 +535,7 @@ Each problem is organized in its own directory and typically includes:
 | [0628-maximum-product-of-three-numbers](https://github.com/reocodes-51/leetcode-practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/reocodes-51/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/reocodes-51/leetcode-practice/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/reocodes-51/leetcode-practice/tree/master/1122-relative-sort-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/reocodes-51/leetcode-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/reocodes-51/leetcode-practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/reocodes-51/leetcode-practice/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -591,6 +594,7 @@ Each problem is organized in its own directory and typically includes:
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/reocodes-51/leetcode-practice/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/reocodes-51/leetcode-practice/tree/master/1122-relative-sort-array) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/reocodes-51/leetcode-practice/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Rolling Hash
 |  |
@@ -675,6 +679,7 @@ Each problem is organized in its own directory and typically includes:
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/reocodes-51/leetcode-practice/tree/master/0455-assign-cookies) |
+| [1122-relative-sort-array](https://github.com/reocodes-51/leetcode-practice/tree/master/1122-relative-sort-array) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -729,4 +734,5 @@ Each problem is organized in its own directory and typically includes:
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/reocodes-51/leetcode-practice/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/reocodes-51/leetcode-practice/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
