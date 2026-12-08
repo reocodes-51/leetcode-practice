@@ -84,6 +84,7 @@ Each problem is organized in its own directory and typically includes:
 | [0977-squares-of-a-sorted-array](https://github.com/reocodes-51/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/reocodes-51/leetcode-practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-last-stone-weight](https://github.com/reocodes-51/leetcode-practice/tree/master/1046-last-stone-weight) |
+| [1051-height-checker](https://github.com/reocodes-51/leetcode-practice/tree/master/1051-height-checker) |
 | [1052-grumpy-bookstore-owner](https://github.com/reocodes-51/leetcode-practice/tree/master/1052-grumpy-bookstore-owner) |
 | [1140-stone-game-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/1140-stone-game-ii) |
 | [1260-shift-2d-grid](https://github.com/reocodes-51/leetcode-practice/tree/master/1260-shift-2d-grid) |
@@ -531,6 +532,7 @@ Each problem is organized in its own directory and typically includes:
 | [0455-assign-cookies](https://github.com/reocodes-51/leetcode-practice/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/reocodes-51/leetcode-practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/reocodes-51/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/reocodes-51/leetcode-practice/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/reocodes-51/leetcode-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/reocodes-51/leetcode-practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/reocodes-51/leetcode-practice/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -588,6 +590,7 @@ Each problem is organized in its own directory and typically includes:
 ## Counting Sort
 |  |
 | ------- |
+| [1051-height-checker](https://github.com/reocodes-51/leetcode-practice/tree/master/1051-height-checker) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/reocodes-51/leetcode-practice/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Rolling Hash
 |  |
@@ -722,4 +725,8 @@ Each problem is organized in its own directory and typically includes:
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/reocodes-51/leetcode-practice/tree/master/1201-ugly-number-iii) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/reocodes-51/leetcode-practice/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
