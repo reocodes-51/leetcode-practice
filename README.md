@@ -81,6 +81,7 @@ Each problem is organized in its own directory and typically includes:
 | [0877-stone-game](https://github.com/reocodes-51/leetcode-practice/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/reocodes-51/leetcode-practice/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/reocodes-51/leetcode-practice/tree/master/0930-binary-subarrays-with-sum) |
+| [0976-largest-perimeter-triangle](https://github.com/reocodes-51/leetcode-practice/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/reocodes-51/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/reocodes-51/leetcode-practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-last-stone-weight](https://github.com/reocodes-51/leetcode-practice/tree/master/1046-last-stone-weight) |
@@ -192,6 +193,7 @@ Each problem is organized in its own directory and typically includes:
 | [0628-maximum-product-of-three-numbers](https://github.com/reocodes-51/leetcode-practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/reocodes-51/leetcode-practice/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/reocodes-51/leetcode-practice/tree/master/0877-stone-game) |
+| [0976-largest-perimeter-triangle](https://github.com/reocodes-51/leetcode-practice/tree/master/0976-largest-perimeter-triangle) |
 | [1025-divisor-game](https://github.com/reocodes-51/leetcode-practice/tree/master/1025-divisor-game) |
 | [1140-stone-game-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/reocodes-51/leetcode-practice/tree/master/1201-ugly-number-iii) |
@@ -344,6 +346,7 @@ Each problem is organized in its own directory and typically includes:
 | [0455-assign-cookies](https://github.com/reocodes-51/leetcode-practice/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/reocodes-51/leetcode-practice/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/reocodes-51/leetcode-practice/tree/master/0860-lemonade-change) |
+| [0976-largest-perimeter-triangle](https://github.com/reocodes-51/leetcode-practice/tree/master/0976-largest-perimeter-triangle) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/reocodes-51/leetcode-practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1386-cinema-seat-allocation](https://github.com/reocodes-51/leetcode-practice/tree/master/1386-cinema-seat-allocation) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/reocodes-51/leetcode-practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -533,6 +536,7 @@ Each problem is organized in its own directory and typically includes:
 | [0451-sort-characters-by-frequency](https://github.com/reocodes-51/leetcode-practice/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/reocodes-51/leetcode-practice/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/reocodes-51/leetcode-practice/tree/master/0628-maximum-product-of-three-numbers) |
+| [0976-largest-perimeter-triangle](https://github.com/reocodes-51/leetcode-practice/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/reocodes-51/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/reocodes-51/leetcode-practice/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/reocodes-51/leetcode-practice/tree/master/1122-relative-sort-array) |
@@ -679,6 +683,7 @@ Each problem is organized in its own directory and typically includes:
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/reocodes-51/leetcode-practice/tree/master/0455-assign-cookies) |
+| [0976-largest-perimeter-triangle](https://github.com/reocodes-51/leetcode-practice/tree/master/0976-largest-perimeter-triangle) |
 | [1122-relative-sort-array](https://github.com/reocodes-51/leetcode-practice/tree/master/1122-relative-sort-array) |
 ## Bracket Sequences
 |  |
@@ -735,4 +740,8 @@ Each problem is organized in its own directory and typically includes:
 | ------- |
 | [1051-height-checker](https://github.com/reocodes-51/leetcode-practice/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/reocodes-51/leetcode-practice/tree/master/1122-relative-sort-array) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/reocodes-51/leetcode-practice/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
