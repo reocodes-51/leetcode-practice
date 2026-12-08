@@ -71,6 +71,7 @@ Each problem is organized in its own directory and typically includes:
 | [0349-intersection-of-two-arrays](https://github.com/reocodes-51/leetcode-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/reocodes-51/leetcode-practice/tree/master/0455-assign-cookies) |
 | [0486-predict-the-winner](https://github.com/reocodes-51/leetcode-practice/tree/master/0486-predict-the-winner) |
+| [0506-relative-ranks](https://github.com/reocodes-51/leetcode-practice/tree/master/0506-relative-ranks) |
 | [0540-single-element-in-a-sorted-array](https://github.com/reocodes-51/leetcode-practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/reocodes-51/leetcode-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/reocodes-51/leetcode-practice/tree/master/0628-maximum-product-of-three-numbers) |
@@ -535,6 +536,7 @@ Each problem is organized in its own directory and typically includes:
 | [0349-intersection-of-two-arrays](https://github.com/reocodes-51/leetcode-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/reocodes-51/leetcode-practice/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/reocodes-51/leetcode-practice/tree/master/0455-assign-cookies) |
+| [0506-relative-ranks](https://github.com/reocodes-51/leetcode-practice/tree/master/0506-relative-ranks) |
 | [0628-maximum-product-of-three-numbers](https://github.com/reocodes-51/leetcode-practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0976-largest-perimeter-triangle](https://github.com/reocodes-51/leetcode-practice/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/reocodes-51/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
@@ -574,6 +576,7 @@ Each problem is organized in its own directory and typically includes:
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/reocodes-51/leetcode-practice/tree/master/0451-sort-characters-by-frequency) |
+| [0506-relative-ranks](https://github.com/reocodes-51/leetcode-practice/tree/master/0506-relative-ranks) |
 | [1046-last-stone-weight](https://github.com/reocodes-51/leetcode-practice/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/reocodes-51/leetcode-practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/reocodes-51/leetcode-practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
