@@ -196,6 +196,7 @@ Each problem is organized in its own directory and typically includes:
 | [0412-fizz-buzz](https://github.com/reocodes-51/leetcode-practice/tree/master/0412-fizz-buzz) |
 | [0486-predict-the-winner](https://github.com/reocodes-51/leetcode-practice/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/reocodes-51/leetcode-practice/tree/master/0628-maximum-product-of-three-numbers) |
+| [0779-k-th-symbol-in-grammar](https://github.com/reocodes-51/leetcode-practice/tree/master/0779-k-th-symbol-in-grammar) |
 | [0836-rectangle-overlap](https://github.com/reocodes-51/leetcode-practice/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/reocodes-51/leetcode-practice/tree/master/0877-stone-game) |
 | [0976-largest-perimeter-triangle](https://github.com/reocodes-51/leetcode-practice/tree/master/0976-largest-perimeter-triangle) |
@@ -514,6 +515,7 @@ Each problem is organized in its own directory and typically includes:
 | ------- |
 | [0067-add-binary](https://github.com/reocodes-51/leetcode-practice/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/reocodes-51/leetcode-practice/tree/master/0231-power-of-two) |
+| [0779-k-th-symbol-in-grammar](https://github.com/reocodes-51/leetcode-practice/tree/master/0779-k-th-symbol-in-grammar) |
 | [1386-cinema-seat-allocation](https://github.com/reocodes-51/leetcode-practice/tree/master/1386-cinema-seat-allocation) |
 | [2527-find-xor-beauty-of-array](https://github.com/reocodes-51/leetcode-practice/tree/master/2527-find-xor-beauty-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/reocodes-51/leetcode-practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -575,6 +577,7 @@ Each problem is organized in its own directory and typically includes:
 | [0203-remove-linked-list-elements](https://github.com/reocodes-51/leetcode-practice/tree/master/0203-remove-linked-list-elements) |
 | [0231-power-of-two](https://github.com/reocodes-51/leetcode-practice/tree/master/0231-power-of-two) |
 | [0486-predict-the-winner](https://github.com/reocodes-51/leetcode-practice/tree/master/0486-predict-the-winner) |
+| [0779-k-th-symbol-in-grammar](https://github.com/reocodes-51/leetcode-practice/tree/master/0779-k-th-symbol-in-grammar) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/reocodes-51/leetcode-practice/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1922-count-good-numbers](https://github.com/reocodes-51/leetcode-practice/tree/master/1922-count-good-numbers) |
 ## Queue
