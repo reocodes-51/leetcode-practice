@@ -59,6 +59,7 @@ Each problem is organized in its own directory and typically includes:
 | [0048-rotate-image](https://github.com/reocodes-51/leetcode-practice/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/reocodes-51/leetcode-practice/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/reocodes-51/leetcode-practice/tree/master/0055-jump-game) |
+| [0078-subsets](https://github.com/reocodes-51/leetcode-practice/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/reocodes-51/leetcode-practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/reocodes-51/leetcode-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -516,6 +517,7 @@ Each problem is organized in its own directory and typically includes:
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/reocodes-51/leetcode-practice/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/reocodes-51/leetcode-practice/tree/master/0078-subsets) |
 | [0231-power-of-two](https://github.com/reocodes-51/leetcode-practice/tree/master/0231-power-of-two) |
 | [0779-k-th-symbol-in-grammar](https://github.com/reocodes-51/leetcode-practice/tree/master/0779-k-th-symbol-in-grammar) |
 | [1386-cinema-seat-allocation](https://github.com/reocodes-51/leetcode-practice/tree/master/1386-cinema-seat-allocation) |
@@ -664,6 +666,7 @@ Each problem is organized in its own directory and typically includes:
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/reocodes-51/leetcode-practice/tree/master/0078-subsets) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Nim Game
 |  |
