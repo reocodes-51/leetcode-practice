@@ -12,7 +12,7 @@ public:
         temp.push_back(nums[idx]);
         solve(nums, idx + 1, temp, ans);
 
-        temp.pop_back();
+        temp.pop_back() ;
 
 
         solve(nums, idx + 1, temp, ans);
