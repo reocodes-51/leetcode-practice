@@ -666,6 +666,7 @@ Each problem is organized in its own directory and typically includes:
 ## Backtracking
 |  |
 | ------- |
+| [0077-combinations](https://github.com/reocodes-51/leetcode-practice/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/reocodes-51/leetcode-practice/tree/master/0078-subsets) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Nim Game
