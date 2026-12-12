@@ -191,6 +191,7 @@ Each problem is organized in its own directory and typically includes:
 | [0050-powx-n](https://github.com/reocodes-51/leetcode-practice/tree/master/0050-powx-n) |
 | [0067-add-binary](https://github.com/reocodes-51/leetcode-practice/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/reocodes-51/leetcode-practice/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/reocodes-51/leetcode-practice/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/reocodes-51/leetcode-practice/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/reocodes-51/leetcode-practice/tree/master/0231-power-of-two) |
 | [0367-valid-perfect-square](https://github.com/reocodes-51/leetcode-practice/tree/master/0367-valid-perfect-square) |
@@ -455,6 +456,7 @@ Each problem is organized in its own directory and typically includes:
 | [0032-longest-valid-parentheses](https://github.com/reocodes-51/leetcode-practice/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/reocodes-51/leetcode-practice/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/reocodes-51/leetcode-practice/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/reocodes-51/leetcode-practice/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/reocodes-51/leetcode-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/reocodes-51/leetcode-practice/tree/master/0152-maximum-product-subarray) |
 | [0486-predict-the-winner](https://github.com/reocodes-51/leetcode-practice/tree/master/0486-predict-the-winner) |
@@ -766,4 +768,8 @@ Each problem is organized in its own directory and typically includes:
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/reocodes-51/leetcode-practice/tree/master/0976-largest-perimeter-triangle) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/reocodes-51/leetcode-practice/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
