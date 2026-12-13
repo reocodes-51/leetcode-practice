@@ -307,6 +307,7 @@ Each problem is organized in its own directory and typically includes:
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/reocodes-51/leetcode-practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/reocodes-51/leetcode-practice/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1773-count-items-matching-a-rule](https://github.com/reocodes-51/leetcode-practice/tree/master/1773-count-items-matching-a-rule) |
+| [1844-replace-all-digits-with-characters](https://github.com/reocodes-51/leetcode-practice/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/reocodes-51/leetcode-practice/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/reocodes-51/leetcode-practice/tree/master/1927-sum-game) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/reocodes-51/leetcode-practice/tree/master/2011-final-value-of-variable-after-performing-operations) |
