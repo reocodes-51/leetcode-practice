@@ -203,6 +203,7 @@ Each problem is organized in its own directory and typically includes:
 | [0877-stone-game](https://github.com/reocodes-51/leetcode-practice/tree/master/0877-stone-game) |
 | [0976-largest-perimeter-triangle](https://github.com/reocodes-51/leetcode-practice/tree/master/0976-largest-perimeter-triangle) |
 | [1025-divisor-game](https://github.com/reocodes-51/leetcode-practice/tree/master/1025-divisor-game) |
+| [1137-n-th-tribonacci-number](https://github.com/reocodes-51/leetcode-practice/tree/master/1137-n-th-tribonacci-number) |
 | [1140-stone-game-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/reocodes-51/leetcode-practice/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/reocodes-51/leetcode-practice/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -464,6 +465,7 @@ Each problem is organized in its own directory and typically includes:
 | [0678-valid-parenthesis-string](https://github.com/reocodes-51/leetcode-practice/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/reocodes-51/leetcode-practice/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/reocodes-51/leetcode-practice/tree/master/1025-divisor-game) |
+| [1137-n-th-tribonacci-number](https://github.com/reocodes-51/leetcode-practice/tree/master/1137-n-th-tribonacci-number) |
 | [1140-stone-game-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/reocodes-51/leetcode-practice/tree/master/1406-stone-game-iii) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/reocodes-51/leetcode-practice/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -773,4 +775,5 @@ Each problem is organized in its own directory and typically includes:
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/reocodes-51/leetcode-practice/tree/master/0070-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/reocodes-51/leetcode-practice/tree/master/1137-n-th-tribonacci-number) |
 <!---LeetCode Topics End-->
