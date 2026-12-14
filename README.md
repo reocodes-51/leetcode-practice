@@ -732,6 +732,7 @@ Each problem is organized in its own directory and typically includes:
 | [0022-generate-parentheses](https://github.com/reocodes-51/leetcode-practice/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/reocodes-51/leetcode-practice/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/reocodes-51/leetcode-practice/tree/master/0678-valid-parenthesis-string) |
+| [1021-remove-outermost-parentheses](https://github.com/reocodes-51/leetcode-practice/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/reocodes-51/leetcode-practice/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/reocodes-51/leetcode-practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Union-Find
