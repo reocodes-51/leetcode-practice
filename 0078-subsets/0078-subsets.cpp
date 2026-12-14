@@ -1,21 +1,28 @@
+
 class Solution {
 public:
 
-    void solve(vector<int>& nums, int idx,
-               vector<int>& temp,
-               vector<vector<int>>& ans) {
+    void solve(vector<int> nums, vector<vector<int>>& ans, vector<int>& temp) {
 
-        if (idx == nums.size()) {
+        if (nums.size() == 0) {
             ans.push_back(temp);
             return;
         }
-        temp.push_back(nums[idx]);
-        solve(nums, idx + 1, temp, ans);
 
-        temp.pop_back() ;
+        vector<int> x1 = temp;
+        vector<int> x2 = temp;
 
+        // Pick
+        x2.push_back(nums[0]);
 
-        solve(nums, idx + 1, temp, ans);
+        // Remove current element
+        nums.erase(nums.begin());
+
+        // Not Pick
+        solve(nums, ans, x1);
+
+        // Pick
+        solve(nums, ans, x2);
     }
 
     vector<vector<int>> subsets(vector<int>& nums) {
@@ -23,7 +30,7 @@ public:
         vector<vector<int>> ans;
         vector<int> temp;
 
-        solve(nums, 0, temp, ans);
+        solve(nums, ans, temp);
 
         return ans;
     }
