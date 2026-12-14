@@ -287,6 +287,7 @@ Each problem is organized in its own directory and typically includes:
 | [0013-roman-to-integer](https://github.com/reocodes-51/leetcode-practice/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/reocodes-51/leetcode-practice/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/reocodes-51/leetcode-practice/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/reocodes-51/leetcode-practice/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/reocodes-51/leetcode-practice/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/reocodes-51/leetcode-practice/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/reocodes-51/leetcode-practice/tree/master/0058-length-of-last-word) |
@@ -460,6 +461,7 @@ Each problem is organized in its own directory and typically includes:
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/reocodes-51/leetcode-practice/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/reocodes-51/leetcode-practice/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/reocodes-51/leetcode-practice/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/reocodes-51/leetcode-practice/tree/master/0055-jump-game) |
@@ -681,6 +683,7 @@ Each problem is organized in its own directory and typically includes:
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/reocodes-51/leetcode-practice/tree/master/0022-generate-parentheses) |
 | [0077-combinations](https://github.com/reocodes-51/leetcode-practice/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/reocodes-51/leetcode-practice/tree/master/0078-subsets) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -726,6 +729,7 @@ Each problem is organized in its own directory and typically includes:
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/reocodes-51/leetcode-practice/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/reocodes-51/leetcode-practice/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/reocodes-51/leetcode-practice/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/reocodes-51/leetcode-practice/tree/master/0678-valid-parenthesis-string) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/reocodes-51/leetcode-practice/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
