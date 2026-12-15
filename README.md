@@ -78,6 +78,7 @@ Each problem is organized in its own directory and typically includes:
 | [0349-intersection-of-two-arrays](https://github.com/reocodes-51/leetcode-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/reocodes-51/leetcode-practice/tree/master/0455-assign-cookies) |
 | [0486-predict-the-winner](https://github.com/reocodes-51/leetcode-practice/tree/master/0486-predict-the-winner) |
+| [0491-non-decreasing-subsequences](https://github.com/reocodes-51/leetcode-practice/tree/master/0491-non-decreasing-subsequences) |
 | [0506-relative-ranks](https://github.com/reocodes-51/leetcode-practice/tree/master/0506-relative-ranks) |
 | [0540-single-element-in-a-sorted-array](https://github.com/reocodes-51/leetcode-practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/reocodes-51/leetcode-practice/tree/master/0560-subarray-sum-equals-k) |
@@ -267,6 +268,7 @@ Each problem is organized in its own directory and typically includes:
 | [0349-intersection-of-two-arrays](https://github.com/reocodes-51/leetcode-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0424-longest-repeating-character-replacement](https://github.com/reocodes-51/leetcode-practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/reocodes-51/leetcode-practice/tree/master/0451-sort-characters-by-frequency) |
+| [0491-non-decreasing-subsequences](https://github.com/reocodes-51/leetcode-practice/tree/master/0491-non-decreasing-subsequences) |
 | [0560-subarray-sum-equals-k](https://github.com/reocodes-51/leetcode-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/reocodes-51/leetcode-practice/tree/master/0567-permutation-in-string) |
 | [0771-jewels-and-stones](https://github.com/reocodes-51/leetcode-practice/tree/master/0771-jewels-and-stones) |
@@ -542,6 +544,7 @@ Each problem is organized in its own directory and typically includes:
 | [0078-subsets](https://github.com/reocodes-51/leetcode-practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/0090-subsets-ii) |
 | [0231-power-of-two](https://github.com/reocodes-51/leetcode-practice/tree/master/0231-power-of-two) |
+| [0491-non-decreasing-subsequences](https://github.com/reocodes-51/leetcode-practice/tree/master/0491-non-decreasing-subsequences) |
 | [0779-k-th-symbol-in-grammar](https://github.com/reocodes-51/leetcode-practice/tree/master/0779-k-th-symbol-in-grammar) |
 | [0784-letter-case-permutation](https://github.com/reocodes-51/leetcode-practice/tree/master/0784-letter-case-permutation) |
 | [1386-cinema-seat-allocation](https://github.com/reocodes-51/leetcode-practice/tree/master/1386-cinema-seat-allocation) |
@@ -695,6 +698,7 @@ Each problem is organized in its own directory and typically includes:
 | [0077-combinations](https://github.com/reocodes-51/leetcode-practice/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/reocodes-51/leetcode-practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/0090-subsets-ii) |
+| [0491-non-decreasing-subsequences](https://github.com/reocodes-51/leetcode-practice/tree/master/0491-non-decreasing-subsequences) |
 | [0784-letter-case-permutation](https://github.com/reocodes-51/leetcode-practice/tree/master/0784-letter-case-permutation) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/reocodes-51/leetcode-practice/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/3348-smallest-divisible-digit-product-ii) |
