@@ -304,6 +304,7 @@ Each problem is organized in its own directory and typically includes:
 | [0567-permutation-in-string](https://github.com/reocodes-51/leetcode-practice/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/reocodes-51/leetcode-practice/tree/master/0678-valid-parenthesis-string) |
 | [0771-jewels-and-stones](https://github.com/reocodes-51/leetcode-practice/tree/master/0771-jewels-and-stones) |
+| [0784-letter-case-permutation](https://github.com/reocodes-51/leetcode-practice/tree/master/0784-letter-case-permutation) |
 | [0796-rotate-string](https://github.com/reocodes-51/leetcode-practice/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/reocodes-51/leetcode-practice/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/reocodes-51/leetcode-practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -539,6 +540,7 @@ Each problem is organized in its own directory and typically includes:
 | [0090-subsets-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/0090-subsets-ii) |
 | [0231-power-of-two](https://github.com/reocodes-51/leetcode-practice/tree/master/0231-power-of-two) |
 | [0779-k-th-symbol-in-grammar](https://github.com/reocodes-51/leetcode-practice/tree/master/0779-k-th-symbol-in-grammar) |
+| [0784-letter-case-permutation](https://github.com/reocodes-51/leetcode-practice/tree/master/0784-letter-case-permutation) |
 | [1386-cinema-seat-allocation](https://github.com/reocodes-51/leetcode-practice/tree/master/1386-cinema-seat-allocation) |
 | [2527-find-xor-beauty-of-array](https://github.com/reocodes-51/leetcode-practice/tree/master/2527-find-xor-beauty-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/reocodes-51/leetcode-practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -689,6 +691,7 @@ Each problem is organized in its own directory and typically includes:
 | [0077-combinations](https://github.com/reocodes-51/leetcode-practice/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/reocodes-51/leetcode-practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/0090-subsets-ii) |
+| [0784-letter-case-permutation](https://github.com/reocodes-51/leetcode-practice/tree/master/0784-letter-case-permutation) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Nim Game
 |  |
