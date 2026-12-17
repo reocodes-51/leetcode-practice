@@ -24,7 +24,7 @@ public:
         vector <int> temp ;
         vector <vector <int>> ans ;
         solve ( nums,temp,ans) ;
-        for ( int i=0 ; i<ans.size() ; i++ ) {
+        for ( int i=0; i<ans.size(); i++ ) {
             sum += xorsum(ans[i]) ;
         }
         return sum ;
