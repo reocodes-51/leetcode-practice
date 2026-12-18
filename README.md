@@ -56,6 +56,7 @@ Each problem is organized in its own directory and typically includes:
 | [0033-search-in-rotated-sorted-array](https://github.com/reocodes-51/leetcode-practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/reocodes-51/leetcode-practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/reocodes-51/leetcode-practice/tree/master/0042-trapping-rain-water) |
+| [0046-permutations](https://github.com/reocodes-51/leetcode-practice/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/reocodes-51/leetcode-practice/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/reocodes-51/leetcode-practice/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/reocodes-51/leetcode-practice/tree/master/0055-jump-game) |
@@ -698,6 +699,7 @@ Each problem is organized in its own directory and typically includes:
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/reocodes-51/leetcode-practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/reocodes-51/leetcode-practice/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/reocodes-51/leetcode-practice/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/reocodes-51/leetcode-practice/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/reocodes-51/leetcode-practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/0090-subsets-ii) |
