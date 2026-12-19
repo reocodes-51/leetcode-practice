@@ -200,6 +200,7 @@ Each problem is organized in its own directory and typically includes:
 | [0013-roman-to-integer](https://github.com/reocodes-51/leetcode-practice/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/reocodes-51/leetcode-practice/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/reocodes-51/leetcode-practice/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/reocodes-51/leetcode-practice/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/reocodes-51/leetcode-practice/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/reocodes-51/leetcode-practice/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/reocodes-51/leetcode-practice/tree/master/0070-climbing-stairs) |
@@ -479,6 +480,7 @@ Each problem is organized in its own directory and typically includes:
 | [0032-longest-valid-parentheses](https://github.com/reocodes-51/leetcode-practice/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/reocodes-51/leetcode-practice/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/reocodes-51/leetcode-practice/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/reocodes-51/leetcode-practice/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/reocodes-51/leetcode-practice/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/reocodes-51/leetcode-practice/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/0119-pascals-triangle-ii) |
@@ -743,6 +745,7 @@ Each problem is organized in its own directory and typically includes:
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/reocodes-51/leetcode-practice/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/reocodes-51/leetcode-practice/tree/master/1201-ugly-number-iii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/reocodes-51/leetcode-practice/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/reocodes-51/leetcode-practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
