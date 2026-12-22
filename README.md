@@ -307,6 +307,7 @@ Each problem is organized in its own directory and typically includes:
 | [0151-reverse-words-in-a-string](https://github.com/reocodes-51/leetcode-practice/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/reocodes-51/leetcode-practice/tree/master/0205-isomorphic-strings) |
 | [0214-shortest-palindrome](https://github.com/reocodes-51/leetcode-practice/tree/master/0214-shortest-palindrome) |
+| [0257-binary-tree-paths](https://github.com/reocodes-51/leetcode-practice/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/reocodes-51/leetcode-practice/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/reocodes-51/leetcode-practice/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/reocodes-51/leetcode-practice/tree/master/0424-longest-repeating-character-replacement) |
@@ -703,6 +704,7 @@ Each problem is organized in its own directory and typically includes:
 | [0144-binary-tree-preorder-traversal](https://github.com/reocodes-51/leetcode-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/reocodes-51/leetcode-practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/reocodes-51/leetcode-practice/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0543-diameter-of-binary-tree) |
 | [3310-remove-methods-from-project](https://github.com/reocodes-51/leetcode-practice/tree/master/3310-remove-methods-from-project) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/reocodes-51/leetcode-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -735,6 +737,7 @@ Each problem is organized in its own directory and typically includes:
 | [0078-subsets](https://github.com/reocodes-51/leetcode-practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/0113-path-sum-ii) |
+| [0257-binary-tree-paths](https://github.com/reocodes-51/leetcode-practice/tree/master/0257-binary-tree-paths) |
 | [0491-non-decreasing-subsequences](https://github.com/reocodes-51/leetcode-practice/tree/master/0491-non-decreasing-subsequences) |
 | [0784-letter-case-permutation](https://github.com/reocodes-51/leetcode-practice/tree/master/0784-letter-case-permutation) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/reocodes-51/leetcode-practice/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -819,6 +822,7 @@ Each problem is organized in its own directory and typically includes:
 | [0144-binary-tree-preorder-traversal](https://github.com/reocodes-51/leetcode-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/reocodes-51/leetcode-practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/reocodes-51/leetcode-practice/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0543-diameter-of-binary-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
@@ -875,6 +879,7 @@ Each problem is organized in its own directory and typically includes:
 | [0144-binary-tree-preorder-traversal](https://github.com/reocodes-51/leetcode-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/reocodes-51/leetcode-practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/reocodes-51/leetcode-practice/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
 |  |
