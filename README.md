@@ -730,6 +730,7 @@ Each problem is organized in its own directory and typically includes:
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/reocodes-51/leetcode-practice/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/reocodes-51/leetcode-practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [3310-remove-methods-from-project](https://github.com/reocodes-51/leetcode-practice/tree/master/3310-remove-methods-from-project) |
 ## Backtracking
