@@ -708,6 +708,7 @@ Each problem is organized in its own directory and typically includes:
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/reocodes-51/leetcode-practice/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0543-diameter-of-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/reocodes-51/leetcode-practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [3310-remove-methods-from-project](https://github.com/reocodes-51/leetcode-practice/tree/master/3310-remove-methods-from-project) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/reocodes-51/leetcode-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -723,11 +724,13 @@ Each problem is organized in its own directory and typically includes:
 | [0112-path-sum](https://github.com/reocodes-51/leetcode-practice/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/reocodes-51/leetcode-practice/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0226-invert-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/reocodes-51/leetcode-practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [3310-remove-methods-from-project](https://github.com/reocodes-51/leetcode-practice/tree/master/3310-remove-methods-from-project) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/reocodes-51/leetcode-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Graph Theory
 |  |
 | ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/reocodes-51/leetcode-practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [3310-remove-methods-from-project](https://github.com/reocodes-51/leetcode-practice/tree/master/3310-remove-methods-from-project) |
 ## Backtracking
 |  |
@@ -798,6 +801,7 @@ Each problem is organized in its own directory and typically includes:
 ## Union-Find
 |  |
 | ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/reocodes-51/leetcode-practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/reocodes-51/leetcode-practice/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/reocodes-51/leetcode-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Floyd's Cycle Finding Algorithm
