@@ -163,6 +163,7 @@ Each problem is organized in its own directory and typically includes:
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/reocodes-51/leetcode-practice/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3731-find-missing-elements](https://github.com/reocodes-51/leetcode-practice/tree/master/3731-find-missing-elements) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/reocodes-51/leetcode-practice/tree/master/3842-toggle-light-bulbs) |
 | [3903-smallest-stable-index-i](https://github.com/reocodes-51/leetcode-practice/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/3904-smallest-stable-index-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/reocodes-51/leetcode-practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -292,6 +293,7 @@ Each problem is organized in its own directory and typically includes:
 | [3471-find-the-largest-almost-missing-integer](https://github.com/reocodes-51/leetcode-practice/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/reocodes-51/leetcode-practice/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/reocodes-51/leetcode-practice/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/reocodes-51/leetcode-practice/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -544,6 +546,7 @@ Each problem is organized in its own directory and typically includes:
 | [3360-stone-removal-game](https://github.com/reocodes-51/leetcode-practice/tree/master/3360-stone-removal-game) |
 | [3477-fruits-into-baskets-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/3477-fruits-into-baskets-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/reocodes-51/leetcode-practice/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/reocodes-51/leetcode-practice/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -612,6 +615,7 @@ Each problem is organized in its own directory and typically includes:
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/reocodes-51/leetcode-practice/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/reocodes-51/leetcode-practice/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/reocodes-51/leetcode-practice/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/reocodes-51/leetcode-practice/tree/master/3842-toggle-light-bulbs) |
 ## Monotonic Stack
 |  |
 | ------- |
