@@ -714,6 +714,7 @@ Each problem is organized in its own directory and typically includes:
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/reocodes-51/leetcode-practice/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/reocodes-51/leetcode-practice/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/reocodes-51/leetcode-practice/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/reocodes-51/leetcode-practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [3310-remove-methods-from-project](https://github.com/reocodes-51/leetcode-practice/tree/master/3310-remove-methods-from-project) |
@@ -731,6 +732,7 @@ Each problem is organized in its own directory and typically includes:
 | [0112-path-sum](https://github.com/reocodes-51/leetcode-practice/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/reocodes-51/leetcode-practice/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0226-invert-binary-tree) |
+| [0547-number-of-provinces](https://github.com/reocodes-51/leetcode-practice/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/reocodes-51/leetcode-practice/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/reocodes-51/leetcode-practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [3310-remove-methods-from-project](https://github.com/reocodes-51/leetcode-practice/tree/master/3310-remove-methods-from-project) |
@@ -738,6 +740,7 @@ Each problem is organized in its own directory and typically includes:
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/reocodes-51/leetcode-practice/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/reocodes-51/leetcode-practice/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/reocodes-51/leetcode-practice/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/reocodes-51/leetcode-practice/tree/master/1791-find-center-of-star-graph) |
@@ -812,6 +815,7 @@ Each problem is organized in its own directory and typically includes:
 ## Union-Find
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/reocodes-51/leetcode-practice/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/reocodes-51/leetcode-practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/reocodes-51/leetcode-practice/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/reocodes-51/leetcode-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
