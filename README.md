@@ -74,6 +74,7 @@ Each problem is organized in its own directory and typically includes:
 | [0162-find-peak-element](https://github.com/reocodes-51/leetcode-practice/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/reocodes-51/leetcode-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/reocodes-51/leetcode-practice/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/reocodes-51/leetcode-practice/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/reocodes-51/leetcode-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/0213-house-robber-ii) |
 | [0283-move-zeroes](https://github.com/reocodes-51/leetcode-practice/tree/master/0283-move-zeroes) |
@@ -551,6 +552,7 @@ Each problem is organized in its own directory and typically includes:
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/reocodes-51/leetcode-practice/tree/master/0048-rotate-image) |
+| [0200-number-of-islands](https://github.com/reocodes-51/leetcode-practice/tree/master/0200-number-of-islands) |
 | [1260-shift-2d-grid](https://github.com/reocodes-51/leetcode-practice/tree/master/1260-shift-2d-grid) |
 | [1672-richest-customer-wealth](https://github.com/reocodes-51/leetcode-practice/tree/master/1672-richest-customer-wealth) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/reocodes-51/leetcode-practice/tree/master/2022-convert-1d-array-into-2d-array) |
@@ -710,6 +712,7 @@ Each problem is organized in its own directory and typically includes:
 | [0144-binary-tree-preorder-traversal](https://github.com/reocodes-51/leetcode-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/reocodes-51/leetcode-practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/reocodes-51/leetcode-practice/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/reocodes-51/leetcode-practice/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/reocodes-51/leetcode-practice/tree/master/0257-binary-tree-paths) |
@@ -731,6 +734,7 @@ Each problem is organized in its own directory and typically includes:
 | [0111-minimum-depth-of-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/reocodes-51/leetcode-practice/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/reocodes-51/leetcode-practice/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/reocodes-51/leetcode-practice/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/reocodes-51/leetcode-practice/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/reocodes-51/leetcode-practice/tree/master/0841-keys-and-rooms) |
@@ -815,6 +819,7 @@ Each problem is organized in its own directory and typically includes:
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/reocodes-51/leetcode-practice/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/reocodes-51/leetcode-practice/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/reocodes-51/leetcode-practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/reocodes-51/leetcode-practice/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
