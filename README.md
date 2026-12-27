@@ -260,6 +260,7 @@ Each problem is organized in its own directory and typically includes:
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/reocodes-51/leetcode-practice/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/reocodes-51/leetcode-practice/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3871-count-commas-in-range-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/reocodes-51/leetcode-practice/tree/master/3894-traffic-signal-color) |
 ## Interactive
 |  |
 | ------- |
@@ -360,6 +361,7 @@ Each problem is organized in its own directory and typically includes:
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/reocodes-51/leetcode-practice/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/reocodes-51/leetcode-practice/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3894-traffic-signal-color](https://github.com/reocodes-51/leetcode-practice/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -548,6 +550,7 @@ Each problem is organized in its own directory and typically includes:
 | [3477-fruits-into-baskets-ii](https://github.com/reocodes-51/leetcode-practice/tree/master/3477-fruits-into-baskets-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/reocodes-51/leetcode-practice/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/reocodes-51/leetcode-practice/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/reocodes-51/leetcode-practice/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
