@@ -96,6 +96,7 @@ Each problem is organized in its own directory and typically includes:
 | [0930-binary-subarrays-with-sum](https://github.com/reocodes-51/leetcode-practice/tree/master/0930-binary-subarrays-with-sum) |
 | [0976-largest-perimeter-triangle](https://github.com/reocodes-51/leetcode-practice/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/reocodes-51/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
+| [0994-rotting-oranges](https://github.com/reocodes-51/leetcode-practice/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/reocodes-51/leetcode-practice/tree/master/0997-find-the-town-judge) |
 | [1004-max-consecutive-ones-iii](https://github.com/reocodes-51/leetcode-practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-last-stone-weight](https://github.com/reocodes-51/leetcode-practice/tree/master/1046-last-stone-weight) |
@@ -558,6 +559,7 @@ Each problem is organized in its own directory and typically includes:
 | ------- |
 | [0048-rotate-image](https://github.com/reocodes-51/leetcode-practice/tree/master/0048-rotate-image) |
 | [0200-number-of-islands](https://github.com/reocodes-51/leetcode-practice/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/reocodes-51/leetcode-practice/tree/master/0994-rotting-oranges) |
 | [1260-shift-2d-grid](https://github.com/reocodes-51/leetcode-practice/tree/master/1260-shift-2d-grid) |
 | [1672-richest-customer-wealth](https://github.com/reocodes-51/leetcode-practice/tree/master/1672-richest-customer-wealth) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/reocodes-51/leetcode-practice/tree/master/2022-convert-1d-array-into-2d-array) |
@@ -743,6 +745,7 @@ Each problem is organized in its own directory and typically includes:
 | [0226-invert-binary-tree](https://github.com/reocodes-51/leetcode-practice/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/reocodes-51/leetcode-practice/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/reocodes-51/leetcode-practice/tree/master/0841-keys-and-rooms) |
+| [0994-rotting-oranges](https://github.com/reocodes-51/leetcode-practice/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/reocodes-51/leetcode-practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [3310-remove-methods-from-project](https://github.com/reocodes-51/leetcode-practice/tree/master/3310-remove-methods-from-project) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/reocodes-51/leetcode-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
